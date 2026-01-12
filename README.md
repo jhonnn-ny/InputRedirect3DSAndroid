@@ -1,4 +1,3 @@
-﻿# InputRedirect3DSAndroid
 
 # InputRedirect3DS Android 🎮
 
@@ -156,3 +155,4 @@ Para dúvidas ou sugestões, abra uma [issue](https://github.com/jhonnn-ny/Input
 ---
 
 Desenvolvido com ❤️ para a comunidade 3DS
+
