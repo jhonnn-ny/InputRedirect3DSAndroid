@@ -1,0 +1,3 @@
+com.a3dsinuptdirection.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

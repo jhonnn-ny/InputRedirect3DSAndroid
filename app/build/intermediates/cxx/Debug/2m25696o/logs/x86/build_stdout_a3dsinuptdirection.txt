@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\jhonny\app\.cxx\Debug\2m25696o\x86'
+ninja: no work to do.
