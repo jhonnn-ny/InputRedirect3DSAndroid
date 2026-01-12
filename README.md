@@ -129,7 +129,7 @@ InputRedirect3DSAndroid/
 ## 🤝 Como Usar
 
 1. Instale o aplicativo no seu dispositivo Android
-2. No seu Nintendo 3DS, instale e execute o InputRedirect
+2. No seu Nintendo 3DS, acesse o menu Rosalina (ou equivalente) e ative o Input Redirection em Miscellaneous Options.
 3. Conecte ambos os dispositivos na mesma rede WiFi
 4. Abra o aplicativo e insira o IP do 3DS
 5. Conecte e divirta-se! 🎮
@@ -149,10 +149,12 @@ Contribuições são bem-vindas! Sinta-se à vontade para:
 5. Abrir um Pull Request
 
 ## 📧 Contato
+jhonnyxalves@hotmail.com
 
 Para dúvidas ou sugestões, abra uma [issue](https://github.com/jhonnn-ny/InputRedirect3DSAndroid/issues) no GitHub.
 
 ---
 
 Desenvolvido com ❤️ para a comunidade 3DS
+
 
