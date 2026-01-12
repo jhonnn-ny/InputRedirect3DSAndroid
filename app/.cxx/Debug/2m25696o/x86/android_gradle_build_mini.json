@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\jhonny\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\jhonny\\app\\.cxx\\Debug\\2m25696o\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\jhonny\\app\\.cxx\\Debug\\2m25696o\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "a3dsinuptdirection::@6890427a1f51a3e7e1df": {
+      "artifactName": "a3dsinuptdirection",
+      "abi": "x86",
+      "output": "C:\\jhonny\\app\\build\\intermediates\\cxx\\Debug\\2m25696o\\obj\\x86\\liba3dsinuptdirection.so",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# ninja log v5
+1	2969	7889124952538154	CMakeFiles/a3dsinuptdirection.dir/AndroidOut.cpp.o	7993dceb9c9a013c
+25	3330	7889124955346231	CMakeFiles/a3dsinuptdirection.dir/Shader.cpp.o	864a356406ed1810
+16	3748	7889124958838178	CMakeFiles/a3dsinuptdirection.dir/main.cpp.o	4fd199c0cfd26e38
+3749	7086	7889124993282003	CMakeFiles/a3dsinuptdirection.dir/Utility.cpp.o	735da6fc3e207ba9
+3331	7218	7889124994705892	CMakeFiles/a3dsinuptdirection.dir/TextureAsset.cpp.o	692c0114a39b3bba
+2981	7875	7889125001515880	CMakeFiles/a3dsinuptdirection.dir/Renderer.cpp.o	bdce0fee2939dbb3
+7876	8238	7889125005427456	C:/jhonny/app/build/intermediates/cxx/Debug/2m25696o/obj/armeabi-v7a/liba3dsinuptdirection.so	a2349220e15e98d5

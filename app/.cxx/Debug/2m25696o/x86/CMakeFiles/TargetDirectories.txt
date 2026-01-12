@@ -1,0 +1,3 @@
+C:/jhonny/app/.cxx/Debug/2m25696o/x86/CMakeFiles/a3dsinuptdirection.dir
+C:/jhonny/app/.cxx/Debug/2m25696o/x86/CMakeFiles/edit_cache.dir
+C:/jhonny/app/.cxx/Debug/2m25696o/x86/CMakeFiles/rebuild_cache.dir

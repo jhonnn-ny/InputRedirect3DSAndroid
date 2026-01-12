@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\main.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\main.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\main.cpp"
+},
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\AndroidOut.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\AndroidOut.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\AndroidOut.cpp"
+},
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\Renderer.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\Renderer.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\Renderer.cpp"
+},
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\Shader.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\Shader.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\Shader.cpp"
+},
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\TextureAsset.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\TextureAsset.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\TextureAsset.cpp"
+},
+{
+  "directory": "C:/jhonny/app/.cxx/Debug/2m25696o/x86_64",
+  "command": "C:\\Users\\vanes\\AppData\\Local\\Android\\Sdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android34 --sysroot=C:/Users/vanes/AppData/Local/Android/Sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Da3dsinuptdirection_EXPORTS -isystem C:/Users/vanes/.gradle/caches/8.13/transforms/06c59d5179e98b3d45fed5a81e7ddab4/transformed/games-activity-4.0.0/prefab/modules/game-activity_static/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\a3dsinuptdirection.dir\\Utility.cpp.o -c C:\\jhonny\\app\\src\\main\\cpp\\Utility.cpp",
+  "file": "C:\\jhonny\\app\\src\\main\\cpp\\Utility.cpp"
+}
+]
